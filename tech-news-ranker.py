@@ -62,7 +62,8 @@ def parse_llm_response(ArticleDict):
         model="gpt-4o-mini",
         instructions=f"Extract the information and add it to the format using the system in {rubric}",
         input= ArticleDict,
-        text_format=ArticleAnalysis
+        text_format=ArticleAnalysis,
+        temperature = 0
     ).output_parsed)
 
 
