@@ -100,6 +100,7 @@ def parse_llm_response(ArticleDict):
         Rubric:
         {rubric}
         """,
+
         input= ArticleDict,
         text_format=ArticleAnalysis,
         temperature = 0
@@ -134,5 +135,5 @@ for article in top_5_articles:
     result = (analyse_article(article))
     top_5_summerised_articles.append(result)
     if result is not None:
-        print(f"{article['title']}:  {result.impact_score}, {result.category} | {result.summary}")
+        print(f"{article['title']}: Score: {result.impact_score} , Category[{result.category}] | Summary: '{result.summary}'")
     
